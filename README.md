@@ -1,10 +1,10 @@
 # Hi, I'm Beshoy Hanna 👋
 
-**Computer Engineering student at the University of Debrecen, Hungary** · FPGA and digital design · embedded systems · LiDAR sensing · semiconductors
+**Computer Science Engineering student at the University of Debrecen, Hungary** · FPGA and digital design · embedded systems · LiDAR sensing · semiconductors
 
 I build one hardware-focused project for every course I take, verify it (simulation, unit tests, formal proofs, CI) and test it on real hardware where I can. My BSc thesis is a **LiDAR-based distance-keeping controller for an autonomous model car**. I am looking for **FPGA / embedded / hardware internships in 2027**.
 
-🌐 Portfolio: **[hannabeshoy.github.io](https://hannabeshoy.github.io)** · 💼 LinkedIn: **[beshoy-hanna-8b52213a0](https://www.linkedin.com/in/beshoy-hanna-8b52213a0)** · 📍 Debrecen, Hungary
+🌐 Portfolio: **[hannabeshoy.github.io](https://hannabeshoy.github.io)** · 💼 LinkedIn: **[hannabeshoy](https://www.linkedin.com/in/hannabeshoy)** · 📍 Debrecen, Hungary
 
 ## Featured projects
 
